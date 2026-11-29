@@ -1,11 +1,11 @@
 {
   "org": "Conflux-Union",
   "window_days": 90,
-  "recent_commits": 862,
+  "recent_commits": 861,
   "active_repos": 16,
   "public_repos": 39,
   "members": 11,
-  "updated_at": "2026-11-28 11:55 UTC",
+  "updated_at": "2026-11-29 12:03 UTC",
   "ranking": [
     {
       "login": "Trirrin",
@@ -37,7 +37,7 @@
     },
     {
       "login": "xpple",
-      "commits": 2
+      "commits": 1
     },
     {
       "login": "zQianWan",
@@ -123,12 +123,11 @@
     "2026-09-25": 3,
     "2026-09-05": 4,
     "2026-09-04": 3,
-    "2026-08-31": 15,
-    "2026-08-30": 1
+    "2026-08-31": 15
   },
   "languages": {
     "Java": 216035,
-    "JSON": 24759,
+    "JSON": 24760,
     "TypeScript": 17451,
     "Markdown": 11009,
     "YAML": 6643,
