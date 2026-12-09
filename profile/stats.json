@@ -1,15 +1,15 @@
 {
   "org": "Conflux-Union",
   "window_days": 90,
-  "recent_commits": 822,
+  "recent_commits": 818,
   "active_repos": 14,
   "public_repos": 39,
   "members": 11,
-  "updated_at": "2026-12-08 14:34 UTC",
+  "updated_at": "2026-12-09 16:54 UTC",
   "ranking": [
     {
       "login": "Trirrin",
-      "commits": 689
+      "commits": 687
     },
     {
       "login": "Chonghua-05",
@@ -30,10 +30,6 @@
     {
       "login": "Nero978",
       "commits": 3
-    },
-    {
-      "login": "Whisperlyric",
-      "commits": 2
     },
     {
       "login": "xpple",
@@ -70,11 +66,9 @@
     "2026-09-15": 1,
     "2026-09-14": 2,
     "2026-09-12": 27,
-    "2026-09-10": 2,
     "2026-10-13": 9,
     "2026-10-12": 9,
     "2026-09-21": 9,
-    "2026-09-09": 2,
     "2026-11-01": 24,
     "2026-10-29": 14,
     "2026-12-08": 5,
@@ -123,7 +117,7 @@
   },
   "languages": {
     "Java": 220850,
-    "JSON": 23453,
+    "JSON": 23454,
     "TypeScript": 16458,
     "Markdown": 10916,
     "YAML": 6582,
