@@ -32,9 +32,9 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 <!-- STATS:START -->
 | 指标 | 数值 |
 |---|---|
-| 近 90 天提交总数 | **783** |
+| 近 90 天提交总数 | **806** |
 | 公开仓库总数 | **39** |
-| 活跃仓库数(90d) | **14** |
+| 活跃仓库数(90d) | **13** |
 | 成员总数 | **11** |
 
 <!-- STATS:END -->
@@ -47,10 +47,10 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 ```mermaid
 xychart-beta
     title "近 90 天每周提交数(按自然周聚合)"
-    x-axis ["09-13", "09-19", "09-26", "10-03", "10-10", "10-17", "10-24", "10-31", "11-07", "11-14", "11-21", "11-28", "12-05"]
-    y-axis "提交数" 0 --> 136
-    bar [34, 73, 77, 63, 32, 20, 77, 87, 104, 42, 114, 3, 41]
-    line [34, 73, 77, 63, 32, 20, 77, 87, 104, 42, 114, 3, 41]
+    x-axis ["09-14", "09-20", "09-27", "10-04", "10-11", "10-18", "10-25", "11-01", "11-08", "11-15", "11-22", "11-29", "12-06"]
+    y-axis "提交数" 0 --> 148
+    bar [35, 69, 79, 58, 32, 27, 79, 110, 95, 27, 124, 7, 62]
+    line [35, 69, 79, 58, 32, 27, 79, 110, 95, 27, 124, 7, 62]
 ```
 
 <!-- CHART_DAILY:END -->
@@ -62,13 +62,19 @@ xychart-beta
 <!-- RANKING:START -->
 | 排名 | 成员 | 提交数 |
 |---:|:---|---:|
-| 🥇 | [@Trirrin](https://github.com/Trirrin) | 653 |
-| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 97 |
-| 🥉 | [@halfkite](https://github.com/halfkite) | 19 |
-| #4 | [@late-maple](https://github.com/late-maple) _(外部贡献者)_ | 5 |
-| #5 | [@mgHurryo](https://github.com/mgHurryo) | 5 |
-| #6 | [@Nero978](https://github.com/Nero978) _(外部贡献者)_ | 3 |
-| #7 | [@zQianWan](https://github.com/zQianWan) | 1 |
+| 🥇 | [@Trirrin](https://github.com/Trirrin) | 634 |
+| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 108 |
+| 🥉 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 26 |
+| #4 | [@halfkite](https://github.com/halfkite) | 19 |
+| #5 | [@late-maple](https://github.com/late-maple) _(外部贡献者)_ | 5 |
+| #6 | [@mgHurryo](https://github.com/mgHurryo) | 5 |
+| #7 | [@Nero978](https://github.com/Nero978) _(外部贡献者)_ | 3 |
+| #8 | [@AdverseMiller](https://github.com/AdverseMiller) _(外部贡献者)_ | 1 |
+| #9 | [@ALaggyDev](https://github.com/ALaggyDev) _(外部贡献者)_ | 1 |
+| #10 | [@BoySanic](https://github.com/BoySanic) _(外部贡献者)_ | 1 |
+| #11 | [@elenaran](https://github.com/elenaran) _(外部贡献者)_ | 1 |
+| #12 | [@sh4sh](https://github.com/sh4sh) _(外部贡献者)_ | 1 |
+| #13 | [@zQianWan](https://github.com/zQianWan) | 1 |
 
 <!-- RANKING:END -->
 
@@ -80,28 +86,28 @@ xychart-beta
 ```mermaid
 pie showData
     title 语言占比(代码行数,活跃仓库合计)
-    "Java" : 220850
-    "C" : 46043
-    "C/C++ Header" : 35468
+    "Java" : 221269
+    "C" : 75456
+    "C/C++ Header" : 29546
+    "JSON" : 26366
     "Kotlin" : 24483
-    "JSON" : 23444
-    "Go" : 17443
     "TypeScript" : 16458
+    "Go" : 14410
     "Vuejs Component" : 11470
-    "Others" : 37296
+    "Others" : 37132
 ```
 
 | 排名 | 语言 | 占比 | 代码行数 |
 |---:|:---|---:|---:|
-| #1 | Java | 51.0% | 220,850 |
-| #2 | C | 10.6% | 46,043 |
-| #3 | C/C++ Header | 8.2% | 35,468 |
-| #4 | Kotlin | 5.7% | 24,483 |
-| #5 | JSON | 5.4% | 23,444 |
-| #6 | Go | 4.0% | 17,443 |
-| #7 | TypeScript | 3.8% | 16,458 |
-| #8 | Vuejs Component | 2.6% | 11,470 |
-| — | 其他 | 8.6% | 37,296 |
+| #1 | Java | 48.5% | 221,269 |
+| #2 | C | 16.5% | 75,456 |
+| #3 | C/C++ Header | 6.5% | 29,546 |
+| #4 | JSON | 5.8% | 26,366 |
+| #5 | Kotlin | 5.4% | 24,483 |
+| #6 | TypeScript | 3.6% | 16,458 |
+| #7 | Go | 3.2% | 14,410 |
+| #8 | Vuejs Component | 2.5% | 11,470 |
+| — | 其他 | 8.1% | 37,132 |
 
 <!-- LANGUAGES:END -->
 
@@ -110,7 +116,7 @@ pie showData
 <div align="center">
 
 <sub>统计由 GitHub Actions 每日自动刷新 &middot; 最近刷新:<!-- UPDATED:START -->
-2026-12-11 19:44 UTC
+2026-12-12 18:24 UTC
 <!-- UPDATED:END --></sub>
 
 </div>
