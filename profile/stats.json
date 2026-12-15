@@ -1,34 +1,34 @@
 {
   "org": "Conflux-Union",
   "window_days": 90,
-  "recent_commits": 855,
-  "active_repos": 13,
+  "recent_commits": 934,
+  "active_repos": 12,
   "public_repos": 39,
   "members": 11,
-  "updated_at": "2026-12-14 19:29 UTC",
+  "updated_at": "2026-12-15 23:18 UTC",
   "ranking": [
     {
       "login": "Trirrin",
-      "commits": 629
+      "commits": 627
     },
     {
       "login": "Chonghua-05",
-      "commits": 162
+      "commits": 205
+    },
+    {
+      "login": "halfkite",
+      "commits": 49
     },
     {
       "login": "xpple",
       "commits": 26
     },
     {
-      "login": "halfkite",
-      "commits": 19
+      "login": "mgHurryo",
+      "commits": 13
     },
     {
       "login": "late-maple",
-      "commits": 5
-    },
-    {
-      "login": "mgHurryo",
       "commits": 5
     },
     {
@@ -81,19 +81,20 @@
     "2026-09-23": 25,
     "2026-09-19": 14,
     "2026-09-18": 14,
-    "2026-09-16": 4,
     "2026-10-13": 9,
     "2026-10-12": 9,
     "2026-09-21": 9,
     "2026-11-01": 25,
     "2026-10-29": 14,
-    "2026-12-14": 32,
-    "2026-12-13": 21,
+    "2026-12-15": 49,
+    "2026-12-14": 50,
+    "2026-12-13": 32,
     "2026-12-10": 5,
     "2026-12-09": 5,
     "2026-12-08": 5,
     "2026-12-07": 27,
-    "2026-12-06": 11,
+    "2026-12-06": 13,
+    "2026-12-05": 3,
     "2026-12-04": 3,
     "2026-11-28": 2,
     "2026-11-27": 29,
@@ -141,17 +142,17 @@
     "2026-10-18": 2
   },
   "languages": {
-    "Java": 226826,
-    "JSON": 26514,
+    "Java": 229002,
+    "JSON": 26474,
     "TypeScript": 16458,
-    "Markdown": 10640,
-    "YAML": 6623,
-    "Gradle": 2462,
+    "Markdown": 10452,
+    "YAML": 6347,
+    "Gradle": 2387,
     "CSS": 634,
-    "Properties": 404,
-    "Bourne Shell": 944,
+    "Properties": 387,
+    "Bourne Shell": 839,
     "Text": 381,
-    "DOS Batch": 574,
+    "DOS Batch": 503,
     "HTML": 121,
     "Kotlin": 24483,
     "Go": 14410,
