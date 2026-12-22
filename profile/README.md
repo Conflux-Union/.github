@@ -32,9 +32,9 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 <!-- STATS:START -->
 | 指标 | 数值 |
 |---|---|
-| 近 90 天提交总数 | **968** |
+| 近 90 天提交总数 | **950** |
 | 公开仓库总数 | **39** |
-| 活跃仓库数(90d) | **12** |
+| 活跃仓库数(90d) | **10** |
 | 成员总数 | **11** |
 
 <!-- STATS:END -->
@@ -47,10 +47,10 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 ```mermaid
 xychart-beta
     title "近 90 天每周提交数(按自然周聚合)"
-    x-axis ["09-23", "09-29", "10-06", "10-13", "10-20", "10-27", "11-03", "11-10", "11-17", "11-24", "12-01", "12-08", "12-15"]
-    y-axis "提交数" 0 --> 153
-    bar [61, 92, 44, 22, 48, 104, 92, 64, 47, 104, 49, 107, 128]
-    line [61, 92, 44, 22, 48, 104, 92, 64, 47, 104, 49, 107, 128]
+    x-axis ["09-24", "09-30", "10-07", "10-14", "10-21", "10-28", "11-04", "11-11", "11-18", "11-25", "12-02", "12-09", "12-16"]
+    y-axis "提交数" 0 --> 195
+    bar [36, 96, 49, 14, 52, 112, 105, 38, 85, 66, 54, 163, 68]
+    line [36, 96, 49, 14, 52, 112, 105, 38, 85, 66, 54, 163, 68]
 ```
 
 <!-- CHART_DAILY:END -->
@@ -62,11 +62,11 @@ xychart-beta
 <!-- RANKING:START -->
 | 排名 | 成员 | 提交数 |
 |---:|:---|---:|
-| 🥇 | [@Trirrin](https://github.com/Trirrin) | 614 |
+| 🥇 | [@Trirrin](https://github.com/Trirrin) | 597 |
 | 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 234 |
 | 🥉 | [@halfkite](https://github.com/halfkite) | 49 |
 | #4 | [@mgHurryo](https://github.com/mgHurryo) | 31 |
-| #5 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 26 |
+| #5 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 25 |
 | #6 | [@late-maple](https://github.com/late-maple) _(外部贡献者)_ | 5 |
 | #7 | [@Nero978](https://github.com/Nero978) _(外部贡献者)_ | 3 |
 | #8 | [@AdverseMiller](https://github.com/AdverseMiller) _(外部贡献者)_ | 1 |
@@ -86,28 +86,28 @@ xychart-beta
 ```mermaid
 pie showData
     title 语言占比(代码行数,活跃仓库合计)
-    "Java" : 228673
+    "Java" : 228690
     "C" : 75456
     "C/C++ Header" : 29546
-    "JSON" : 26479
-    "Kotlin" : 24483
+    "JSON" : 26439
+    "Kotlin" : 21859
     "TypeScript" : 16458
     "Go" : 14410
     "Vuejs Component" : 11470
-    "Others" : 36615
+    "Others" : 35046
 ```
 
 | 排名 | 语言 | 占比 | 代码行数 |
 |---:|:---|---:|---:|
-| #1 | Java | 49.3% | 228,673 |
-| #2 | C | 16.3% | 75,456 |
+| #1 | Java | 49.8% | 228,690 |
+| #2 | C | 16.4% | 75,456 |
 | #3 | C/C++ Header | 6.4% | 29,546 |
-| #4 | JSON | 5.7% | 26,479 |
-| #5 | Kotlin | 5.3% | 24,483 |
+| #4 | JSON | 5.8% | 26,439 |
+| #5 | Kotlin | 4.8% | 21,859 |
 | #6 | TypeScript | 3.6% | 16,458 |
 | #7 | Go | 3.1% | 14,410 |
 | #8 | Vuejs Component | 2.5% | 11,470 |
-| — | 其他 | 7.9% | 36,615 |
+| — | 其他 | 7.6% | 35,046 |
 
 <!-- LANGUAGES:END -->
 
@@ -116,7 +116,7 @@ pie showData
 <div align="center">
 
 <sub>统计由 GitHub Actions 每日自动刷新 &middot; 最近刷新:<!-- UPDATED:START -->
-2026-12-21 10:45 UTC
+2026-12-22 10:24 UTC
 <!-- UPDATED:END --></sub>
 
 </div>
