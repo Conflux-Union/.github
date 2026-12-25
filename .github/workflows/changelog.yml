@@ -6,7 +6,7 @@ name: Changelog
 #
 #   jobs:
 #     Generate-Changelog:
-#       uses: Conflux-Union/.github/.github/workflows/changelog.yml@v4
+#       uses: Conflux-Union/.github/.github/workflows/changelog.yml@v5
 #       with:
 #         tag: v1.2.3
 #         exclude: |
@@ -63,7 +63,7 @@ on:
         description: 'Branch or tag of this repository the agent script is cloned from.'
         required: false
         type: string
-        default: 'v4'
+        default: 'v5'
       artifact-name:
         description: 'Name of the uploaded changelog artifact.'
         required: false
@@ -88,7 +88,7 @@ on:
         description: 'Branch or tag of this repository the agent script is cloned from.'
         required: false
         type: string
-        default: 'v4'
+        default: 'v5'
 permissions:
   contents: read
   issues: read
@@ -104,7 +104,7 @@ jobs:
           fetch-depth: 0
       - name: Clone changelog tooling
         env:
-          TOOLING_REF: ${{ inputs.tooling-ref || 'v4' }}
+          TOOLING_REF: ${{ inputs.tooling-ref || 'v5' }}
         run: |
           set -euo pipefail
           git clone --depth 1 --branch "$TOOLING_REF" \

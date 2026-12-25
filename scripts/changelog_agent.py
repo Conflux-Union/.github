@@ -51,6 +51,10 @@ import anthropic
 ANTHROPIC_BASE_URL_DEFAULT = "https://cf.api.fan"
 MODEL_DEFAULT = "deepseek-flash"
 MAX_TOOL_OUTPUT_CHARS = 24_000
+MAX_TOKENS = 16_000
+# The relay enforces the Anthropic Messages schema: budget_tokens must be
+# at least 1024 and below max_tokens.
+THINKING_BUDGET_TOKENS = MAX_TOKENS // 2
 
 
 # --- read-only command gate -------------------------------------------------
@@ -579,7 +583,13 @@ def run_agent(
 
     def request(investigate: bool):
         nonlocal api_calls, tokens_in, tokens_out, cache_read, cache_write
-        kwargs = dict(model=model, max_tokens=16000, system=system, messages=messages)
+        kwargs = dict(
+            model=model,
+            max_tokens=MAX_TOKENS,
+            system=system,
+            messages=messages,
+            thinking={"type": "enabled", "budget_tokens": THINKING_BUDGET_TOKENS},
+        )
         # The submit tool must stay available even once the investigation
         # budget is gone -- it is the only way to finish the run.
         kwargs["tools"] = [SUBMIT_TOOL] + TOOLS if investigate else [SUBMIT_TOOL]
@@ -588,12 +598,8 @@ def run_agent(
         first_delta_at = None
         # Streamed instead of a single blocking create() so the reporter can
         # print a per-second heartbeat while the model generates; the final
-        # message is identical. MiMo accepts the Anthropic Messages shape
-        # but spells thinking config without a token budget, so it rides in
-        # via extra_body.
-        with client.messages.stream(
-            **kwargs, extra_body={"thinking": {"type": "enabled"}}
-        ) as stream:
+        # message is identical.
+        with client.messages.stream(**kwargs) as stream:
             for event in stream:
                 if event.type == "content_block_start":
                     block_type = event.content_block.type
@@ -1345,6 +1351,11 @@ def self_test() -> int:
     bodies = _MockHandler.calls
     _expect(len(bodies) == 6, f"expected 6 API calls, got {len(bodies)}")
     _expect(bodies[0].get("thinking", {}).get("type") == "enabled", "thinking enabled")
+    thinking_budget = bodies[0].get("thinking", {}).get("budget_tokens") or 0
+    _expect(
+        1024 <= thinking_budget < bodies[0]["max_tokens"],
+        "thinking budget is outside the Anthropic range",
+    )
     _expect(
         any(tool.get("name") == "bash" for tool in bodies[0].get("tools", [])),
         "bash tool offered",
