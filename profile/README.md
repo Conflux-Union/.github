@@ -34,7 +34,7 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 |---|---|
 | 近 90 天提交总数 | **1015** |
 | 公开仓库总数 | **39** |
-| 活跃仓库数(90d) | **10** |
+| 活跃仓库数(90d) | **9** |
 | 成员总数 | **11** |
 
 <!-- STATS:END -->
@@ -47,10 +47,10 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 ```mermaid
 xychart-beta
     title "近 90 天每周提交数(按自然周聚合)"
-    x-axis ["09-27", "10-03", "10-10", "10-17", "10-24", "10-31", "11-07", "11-14", "11-21", "11-28", "12-05", "12-12", "12-19"]
-    y-axis "提交数" 0 --> 283
-    bar [70, 63, 34, 24, 79, 91, 104, 42, 122, 9, 58, 236, 81]
-    line [70, 63, 34, 24, 79, 91, 104, 42, 122, 9, 58, 236, 81]
+    x-axis ["09-28", "10-04", "10-11", "10-18", "10-25", "11-01", "11-08", "11-15", "11-22", "11-29", "12-06", "12-13", "12-20"]
+    y-axis "提交数" 0 --> 295
+    bar [64, 58, 32, 27, 79, 110, 95, 27, 124, 10, 65, 246, 76]
+    line [64, 58, 32, 27, 79, 110, 95, 27, 124, 10, 65, 246, 76]
 ```
 
 <!-- CHART_DAILY:END -->
@@ -62,8 +62,8 @@ xychart-beta
 <!-- RANKING:START -->
 | 排名 | 成员 | 提交数 |
 |---:|:---|---:|
-| 🥇 | [@Trirrin](https://github.com/Trirrin) | 582 |
-| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 313 |
+| 🥇 | [@Trirrin](https://github.com/Trirrin) | 579 |
+| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 316 |
 | 🥉 | [@halfkite](https://github.com/halfkite) | 49 |
 | #4 | [@mgHurryo](https://github.com/mgHurryo) | 32 |
 | #5 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 25 |
@@ -86,28 +86,28 @@ xychart-beta
 ```mermaid
 pie showData
     title 语言占比(代码行数,活跃仓库合计)
-    "Java" : 255458
+    "Java" : 253940
     "C" : 75456
     "C/C++ Header" : 29546
-    "JSON" : 26476
+    "JSON" : 26442
     "Kotlin" : 21859
     "TypeScript" : 16458
     "Go" : 14410
     "Vuejs Component" : 11470
-    "Others" : 35080
+    "Others" : 34743
 ```
 
 | 排名 | 语言 | 占比 | 代码行数 |
 |---:|:---|---:|---:|
-| #1 | Java | 52.5% | 255,458 |
-| #2 | C | 15.5% | 75,456 |
+| #1 | Java | 52.4% | 253,940 |
+| #2 | C | 15.6% | 75,456 |
 | #3 | C/C++ Header | 6.1% | 29,546 |
-| #4 | JSON | 5.4% | 26,476 |
+| #4 | JSON | 5.5% | 26,442 |
 | #5 | Kotlin | 4.5% | 21,859 |
 | #6 | TypeScript | 3.4% | 16,458 |
 | #7 | Go | 3.0% | 14,410 |
 | #8 | Vuejs Component | 2.4% | 11,470 |
-| — | 其他 | 7.2% | 35,080 |
+| — | 其他 | 7.2% | 34,743 |
 
 <!-- LANGUAGES:END -->
 
@@ -116,7 +116,7 @@ pie showData
 <div align="center">
 
 <sub>统计由 GitHub Actions 每日自动刷新 &middot; 最近刷新:<!-- UPDATED:START -->
-2026-12-25 10:43 UTC
+2026-12-26 10:11 UTC
 <!-- UPDATED:END --></sub>
 
 </div>
