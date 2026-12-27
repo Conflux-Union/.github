@@ -1,15 +1,15 @@
 {
   "org": "Conflux-Union",
   "window_days": 90,
-  "recent_commits": 1015,
-  "active_repos": 9,
+  "recent_commits": 1013,
+  "active_repos": 8,
   "public_repos": 39,
   "members": 11,
-  "updated_at": "2026-12-26 10:11 UTC",
+  "updated_at": "2026-12-27 10:26 UTC",
   "ranking": [
     {
       "login": "Trirrin",
-      "commits": 579
+      "commits": 577
     },
     {
       "login": "Chonghua-05",
@@ -76,7 +76,6 @@
     "2026-10-02": 18,
     "2026-10-13": 9,
     "2026-10-12": 9,
-    "2026-09-27": 2,
     "2026-11-01": 25,
     "2026-10-29": 14,
     "2026-12-23": 11,
@@ -143,17 +142,17 @@
     "2026-10-18": 2
   },
   "languages": {
-    "Java": 253940,
-    "JSON": 26442,
+    "Java": 249309,
+    "JSON": 26377,
     "TypeScript": 16458,
-    "Markdown": 9705,
-    "YAML": 6063,
-    "Gradle": 2197,
+    "Markdown": 9426,
+    "YAML": 5870,
+    "Gradle": 1865,
     "CSS": 634,
-    "Properties": 350,
-    "Bourne Shell": 503,
-    "Text": 389,
-    "DOS Batch": 288,
+    "Properties": 306,
+    "Bourne Shell": 397,
+    "Text": 357,
+    "DOS Batch": 217,
     "HTML": 121,
     "Kotlin": 21859,
     "Go": 14410,
@@ -165,11 +164,11 @@
     "TOML": 164,
     "ProGuard": 70,
     "C": 75456,
-    "Python": 3267,
+    "Python": 3075,
     "CMake": 329,
     "SVG": 74,
-    "CSV": 30,
     "C/C++ Header": 29546,
+    "CSV": 23,
     "TeX": 661,
     "make": 40
   }
