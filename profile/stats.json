@@ -5,7 +5,7 @@
   "active_repos": 8,
   "public_repos": 39,
   "members": 11,
-  "updated_at": "2026-12-27 10:26 UTC",
+  "updated_at": "2026-12-28 11:43 UTC",
   "ranking": [
     {
       "login": "Trirrin",
@@ -143,7 +143,7 @@
   },
   "languages": {
     "Java": 249309,
-    "JSON": 26377,
+    "JSON": 26376,
     "TypeScript": 16458,
     "Markdown": 9426,
     "YAML": 5870,
