@@ -32,7 +32,7 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 <!-- STATS:START -->
 | 指标 | 数值 |
 |---|---|
-| 近 90 天提交总数 | **1000** |
+| 近 90 天提交总数 | **981** |
 | 公开仓库总数 | **39** |
 | 活跃仓库数(90d) | **8** |
 | 成员总数 | **11** |
@@ -47,10 +47,10 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 ```mermaid
 xychart-beta
     title "近 90 天每周提交数(按自然周聚合)"
-    x-axis ["10-01", "10-07", "10-14", "10-21", "10-28", "11-04", "11-11", "11-18", "11-25", "12-02", "12-09", "12-16", "12-23"]
-    y-axis "提交数" 0 --> 196
-    bar [78, 49, 14, 52, 112, 105, 38, 85, 66, 54, 164, 146, 32]
-    line [78, 49, 14, 52, 112, 105, 38, 85, 66, 54, 164, 146, 32]
+    x-axis ["10-02", "10-08", "10-15", "10-22", "10-29", "11-05", "11-12", "11-19", "11-26", "12-03", "12-10", "12-17", "12-24"]
+    y-axis "提交数" 0 --> 220
+    bar [64, 45, 13, 67, 109, 105, 26, 111, 41, 58, 184, 132, 21]
+    line [64, 45, 13, 67, 109, 105, 26, 111, 41, 58, 184, 132, 21]
 ```
 
 <!-- CHART_DAILY:END -->
@@ -62,10 +62,10 @@ xychart-beta
 <!-- RANKING:START -->
 | 排名 | 成员 | 提交数 |
 |---:|:---|---:|
-| 🥇 | [@Trirrin](https://github.com/Trirrin) | 564 |
-| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 316 |
+| 🥇 | [@Trirrin](https://github.com/Trirrin) | 550 |
+| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 314 |
 | 🥉 | [@halfkite](https://github.com/halfkite) | 49 |
-| #4 | [@mgHurryo](https://github.com/mgHurryo) | 32 |
+| #4 | [@mgHurryo](https://github.com/mgHurryo) | 29 |
 | #5 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 25 |
 | #6 | [@late-maple](https://github.com/late-maple) _(外部贡献者)_ | 5 |
 | #7 | [@Nero978](https://github.com/Nero978) _(外部贡献者)_ | 3 |
@@ -116,7 +116,7 @@ pie showData
 <div align="center">
 
 <sub>统计由 GitHub Actions 每日自动刷新 &middot; 最近刷新:<!-- UPDATED:START -->
-2026-12-29 11:12 UTC
+2026-12-30 10:52 UTC
 <!-- UPDATED:END --></sub>
 
 </div>
