@@ -32,7 +32,7 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 <!-- STATS:START -->
 | 指标 | 数值 |
 |---|---|
-| 近 90 天提交总数 | **959** |
+| 近 90 天提交总数 | **940** |
 | 公开仓库总数 | **39** |
 | 活跃仓库数(90d) | **8** |
 | 成员总数 | **11** |
@@ -47,10 +47,10 @@ Conflux-Union 是一个由社区驱动的组织,专注于:
 ```mermaid
 xychart-beta
     title "近 90 天每周提交数(按自然周聚合)"
-    x-axis ["10-04", "10-10", "10-17", "10-24", "10-31", "11-07", "11-14", "11-21", "11-28", "12-05", "12-12", "12-19", "12-26"]
-    y-axis "提交数" 0 --> 283
-    bar [54, 34, 24, 79, 91, 104, 42, 122, 9, 58, 236, 96, 0]
-    line [54, 34, 24, 79, 91, 104, 42, 122, 9, 58, 236, 96, 0]
+    x-axis ["10-05", "10-11", "10-18", "10-25", "11-01", "11-08", "11-15", "11-22", "11-29", "12-06", "12-13", "12-20", "12-27"]
+    y-axis "提交数" 0 --> 295
+    bar [34, 32, 27, 79, 110, 95, 27, 124, 10, 65, 246, 76, 2]
+    line [34, 32, 27, 79, 110, 95, 27, 124, 10, 65, 246, 76, 2]
 ```
 
 <!-- CHART_DAILY:END -->
@@ -62,8 +62,8 @@ xychart-beta
 <!-- RANKING:START -->
 | 排名 | 成员 | 提交数 |
 |---:|:---|---:|
-| 🥇 | [@Trirrin](https://github.com/Trirrin) | 531 |
-| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 314 |
+| 🥇 | [@Trirrin](https://github.com/Trirrin) | 510 |
+| 🥈 | [@Chonghua-05](https://github.com/Chonghua-05) | 315 |
 | 🥉 | [@halfkite](https://github.com/halfkite) | 49 |
 | #4 | [@mgHurryo](https://github.com/mgHurryo) | 29 |
 | #5 | [@xpple](https://github.com/xpple) _(外部贡献者)_ | 23 |
@@ -73,7 +73,8 @@ xychart-beta
 | #9 | [@ALaggyDev](https://github.com/ALaggyDev) _(外部贡献者)_ | 1 |
 | #10 | [@BoySanic](https://github.com/BoySanic) _(外部贡献者)_ | 1 |
 | #11 | [@elenaran](https://github.com/elenaran) _(外部贡献者)_ | 1 |
-| #12 | [@sh4sh](https://github.com/sh4sh) _(外部贡献者)_ | 1 |
+| #12 | [@rianfalltwilight-lab](https://github.com/rianfalltwilight-lab) _(外部贡献者)_ | 1 |
+| #13 | [@sh4sh](https://github.com/sh4sh) _(外部贡献者)_ | 1 |
 
 <!-- RANKING:END -->
 
@@ -85,7 +86,7 @@ xychart-beta
 ```mermaid
 pie showData
     title 语言占比(代码行数,活跃仓库合计)
-    "Java" : 249309
+    "Java" : 250323
     "C" : 75456
     "C/C++ Header" : 29546
     "JSON" : 26370
@@ -98,8 +99,8 @@ pie showData
 
 | 排名 | 语言 | 占比 | 代码行数 |
 |---:|:---|---:|---:|
-| #1 | Java | 52.1% | 249,309 |
-| #2 | C | 15.8% | 75,456 |
+| #1 | Java | 52.2% | 250,323 |
+| #2 | C | 15.7% | 75,456 |
 | #3 | C/C++ Header | 6.2% | 29,546 |
 | #4 | JSON | 5.5% | 26,370 |
 | #5 | Kotlin | 4.6% | 21,859 |
@@ -115,7 +116,7 @@ pie showData
 <div align="center">
 
 <sub>统计由 GitHub Actions 每日自动刷新 &middot; 最近刷新:<!-- UPDATED:START -->
-2027-01-01 11:16 UTC
+2027-01-02 10:30 UTC
 <!-- UPDATED:END --></sub>
 
 </div>
